@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-android/
+release/
+test-results/
+playwright-report/
+*.jks
+*.p12
+*.pem
+*.key
+.certs/
+.vite/
+*.log
